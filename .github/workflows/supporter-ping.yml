@@ -1,5 +1,6 @@
 name: voz supporter ping
 
+### run every 30 minute
 on:
   schedule:
     - cron: '*/30 * * * *'
